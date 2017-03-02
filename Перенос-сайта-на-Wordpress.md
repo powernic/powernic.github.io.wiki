@@ -6,7 +6,7 @@ Search Replace DB представляет из себя скрипт замен
 
 ![image](https://cloud.githubusercontent.com/assets/2115607/23516673/f93b8bd8-ff7e-11e6-8de4-a33dc39e1aeb.png)
 
-И загрузим туда содержимое архива со скриптами скачанного с репозитория.
+В каталог `replace` загрузим содержимое архива со скриптами скачанного с репозитория.
 
 ![image](https://cloud.githubusercontent.com/assets/2115607/23516719/1c632850-ff7f-11e6-9243-ca0d3ccf2c83.png)
 

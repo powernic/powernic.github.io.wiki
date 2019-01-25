@@ -1,29 +1,20 @@
-```
 #include <unistd.h>
 
 void	ft_putnbr_fd(int n, int fd )
 {
     char	out;
     out = 0;
-    short int isNegative = 0;
+    short int sign = 1;
     if (n < 0)
     {
-        isNegative = 1;
+        sign = -1;
         write(fd, "-", 1);
     }
-    if(n>9 || isNegative && n < -9){
-        if(isNegative) {
-            ft_putnbr_fd(-(n / 10), fd);
-        }else {
-            ft_putnbr_fd((n / 10), fd);
-        }
+    if( n > 9 || n < -9){
+        ft_putnbr_fd(sign * (n / 10), fd);
     }
 
-    if(isNegative){
-        out = - (n % 10) + '0';
-    }else{
-        out = n % 10 + '0';
-    }
+    out = sign * (n % 10) + '0';
     write(fd, &out, 1);
 }
 
@@ -34,4 +25,3 @@ int	main(void)
     a = -2147483648;
     ft_putnbr_fd(a, 1);
 }
-```
